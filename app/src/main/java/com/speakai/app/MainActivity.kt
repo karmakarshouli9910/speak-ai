@@ -77,7 +77,8 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
                         "Language not supported",
                         Toast.LENGTH_LONG
                     ).show()
-                } else {
+                } else {tts?.setPitch(0.85f)
+tts?.setSpeechRate(0.9f)
                     tts?.speak(
                         message,
                         TextToSpeech.QUEUE_FLUSH,
